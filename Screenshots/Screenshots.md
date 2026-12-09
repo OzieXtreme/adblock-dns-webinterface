@@ -1,10 +1,16 @@
 <div style="display: flex; overflow-x: auto; gap: 10px; padding: 10px;">
 
   <img src="1. Statistic_Tab_Bluered-Dev.png" style="height: 400px; flex-shrink: 0;">
-  <img src="2. Files-Explorer-Webview.png" style="height: 400px; flex-shrink: 0;">
-  <img src="3. Files-Explorer-Webview-Editor.png" style="height: 400px; flex-shrink: 0;">
-  <!-- ... weitere Bilder hier einfügen ... -->
-
+  <img src="screenshot-1.png" style="height: 400px; flex-shrink: 0;">
+  <img src="screenshot-2.png" style="height: 400px; flex-shrink: 0;">
+  <img src="screenshot-3.png" style="height: 400px; flex-shrink: 0;">
+  <img src="screenshot-4.png" style="height: 400px; flex-shrink: 0;">
+  <img src="screenshot-5.png" style="height: 400px; flex-shrink: 0;">
+  <img src="screenshot-6.png" style="height: 400px; flex-shrink: 0;">
+  <img src="screenshot-7.png" style="height: 400px; flex-shrink: 0;">
+  <img src="screenshot-8.png" style="height: 400px; flex-shrink: 0;">
+  <img src="screenshot-9.png" style="height: 400px; flex-shrink: 0;">
+  <img src="screenshot-10.png" style="height: 400px; flex-shrink: 0;">
 </div>
 
 # English

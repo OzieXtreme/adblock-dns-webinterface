@@ -1,3 +1,4 @@
+English
 # Note About the Screenshots
 
 ## New Program Version – Not Yet Publicly Available
@@ -27,6 +28,8 @@ Please do not share, publish, or link these screenshots or the version shown wit
 
 
 
+
+# German
 # Hinweis zu den Screenshots
 
 ## Neue Programmversion – noch nicht öffentlich verfügbar

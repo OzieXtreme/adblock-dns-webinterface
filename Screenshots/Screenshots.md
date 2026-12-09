@@ -1,3 +1,12 @@
+<div style="display: flex; overflow-x: auto; gap: 10px; padding: 10px;">
+
+  <img src="1. Statistic_Tab_Bluered-Dev.png" style="height: 400px; flex-shrink: 0;">
+  <img src="2. Files-Explorer-Webview.png" style="height: 400px; flex-shrink: 0;">
+  <img src="3. Files-Explorer-Webview-Editor.png" style="height: 400px; flex-shrink: 0;">
+  <!-- ... weitere Bilder hier einfügen ... -->
+
+</div>
+
 # English
 # Note About the Screenshots
 

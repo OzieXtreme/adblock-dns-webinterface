@@ -1,3 +1,32 @@
+# Note About the Screenshots
+
+## New Program Version – Not Yet Publicly Available
+
+The screenshots contained in this repository/folder show a **new version** of the program.
+
+### Important Notes
+
+- ⚠️ **This version is currently _not_ freely accessible to all users.**
+- 🚫 **There are currently _no plans_ to make this version available online for now.**
+- 🔒 The screenshots are intended solely for internal viewing and documentation.
+
+### Status
+
+| Item | Status |
+|---|---|
+| New version available | ✅ Yes |
+| Publicly accessible | ❌ No |
+| Release planned | ❌ Not for now |
+| Internal viewing only | ✅ Yes |
+
+### Please Note
+
+Please do not share, publish, or link these screenshots or the version shown without explicit permission.
+
+---
+
+
+
 # Hinweis zu den Screenshots
 
 ## Neue Programmversion – noch nicht öffentlich verfügbar
